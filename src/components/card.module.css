@@ -1,0 +1,33 @@
+.card {
+    width: 250px;
+    height: 300px;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    overflow: hidden; /* This prevents content from leaking out */
+    display: flex;
+    flex-direction: column;
+}
+
+.cardimg {
+    width: 100%;
+    height: 70%;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.cardtext {
+    padding: 10px;
+}
+
+.cardtopic {
+    color: blue;
+    margin: 0;
+    font-size: 1.1em;
+}
+
+.carddesc {
+    margin: 5px 0 0 0;
+    font-size: 0.85em;
+    color: #555;
+}
